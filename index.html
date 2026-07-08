@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projet 4.2 - Galerie Congo Grid</title>
+    <!-- Lien vers le CSS externe -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1> Galerie du Congo</h1>
+        <p>Brazzaville • Akieni • Paysages d'Afrique</p>
+
+        <!-- Filtres (bonus) -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all"> Tous</button>
+            <button class="filter-btn" data-filter="nature"> Nature</button>
+            <button class="filter-btn" data-filter="events"> Événements</button>
+            <button class="filter-btn" data-filter="culture"> Culture</button>
+            <button class="filter-btn" data-filter="urban"> Urbain</button>
+        </div>
+    </header>
+
+    <!-- GRILLE 3 COLONNES -->
+    <div class="gallery" id="gallery">
+
+        <!-- 1. FEATURED : occupe 2 cols et 2 rows -->
+        <div class="gallery-item featured" data-category="nature" data-title="Cascades de la Loufoulakari" data-desc="Chutes d'eau majestueuses près de Brazzaville">
+            <img src="images/images (1).jpg" alt="Cascades Congo" loading="lazy">
+            <div class="overlay">
+                <h3>Cascades de la Loufoulakari</h3>
+                <p>Chutes d'eau majestueuses aux portes de Brazzaville.</p>
+                <span class="category-badge"> Nature</span>
+            </div>
+        </div>
+
+        <!-- 2. -->
+        <div class="gallery-item" data-category="urban" data-title="Boulevard de Brazzaville" data-desc="Vue animée du centre-ville">
+            <img src="images/boulevard.jpg" alt="Brazzaville urbain" loading="lazy">
+            <div class="overlay">
+                <h3>Boulevard de Brazzaville</h3>
+                <p>L'effervescence de la capitale congolaise.</p>
+                <span class="category-badge"> Urbain</span>
+            </div>
+        </div>
+
+        <!-- 3. -->
+        <div class="gallery-item" data-category="culture" data-title="Marché de Moungali" data-desc="Couleurs et artisanat local">
+            <img src="images/marché de mougalie.jpg" alt="Marché Moungali" loading="lazy">
+            <div class="overlay">
+                <h3>Marché de Moungali</h3>
+                <p>Artisanat, tissus et saveurs d'Afrique centrale.</p>
+                <span class="category-badge"> Culture</span>
+            </div>
+        </div>
+
+        <!-- 4. -->
+        <div class="gallery-item" data-category="events" data-title="Fête de l'Indépendance" data-desc="Parade et danses traditionnelles">
+            <img src="images/fete de l'independances.jpg" alt="Fête indépendance" loading="lazy">
+            <div class="overlay">
+                <h3>Fête de l'Indépendance</h3>
+                <p>Ambiance festive et couleurs nationales.</p>
+                <span class="category-badge"> Événements</span>
+            </div>
+        </div>
+
+        <!-- 5. -->
+        <div class="gallery-item" data-category="nature" data-title="Savane du Pool" data-desc="Étendues dorées et baobabs">
+            <img src="images/savanes du pool2.jpg" alt="Savane Pool" loading="lazy">
+            <div class="overlay">
+                <h3>Savane du Pool</h3>
+                <p>Paysages sauvages et baobabs centenaires.</p>
+                <span class="category-badge"> Nature</span>
+            </div>
+        </div>
+
+        <!-- 6. -->
+        <div class="gallery-item" data-category="urban" data-title="Rond-point des Armées" data-desc="Monument et circulation">
+            <img src="images/ronds point des armées.jpg" alt="Rond-point des Armées" loading="lazy">
+            <div class="overlay">
+                <h3>Rond-point des Armées</h3>
+                <p>Point névralgique de la ville.</p>
+                <span class="category-badge"> Urbain</span>
+            </div>
+        </div>
+
+        <!-- 7. -->
+        <div class="gallery-item" data-category="events" data-title="Festival Akieni" data-desc="Musique et danse au bord du fleuve">
+            <img src="images/akienie1.jpg" alt="Festival Akieni" loading="lazy">
+            <div class="overlay">
+                <h3>Céremonie Akieni</h3>
+                <p>Rythmes tech et innovation.</p>
+                <span class="category-badge"> Événements</span>
+            </div>
+        </div>
+
+        
+
+        <!-- 9. -->
+        <div class="gallery-item" data-category="nature" data-title="Fleuve Congo" data-desc="Le plus puissant fleuve d'Afrique">
+            <img src="images/fleuves congo.jpg" alt="Fleuve Congo" loading="lazy">
+            <div class="overlay">
+                <h3>Fleuve Congo</h3>
+                <p>Immensité et vie sauvage au fil de l'eau.</p>
+                <span class="category-badge">🌿 Nature</span>
+            </div>
+        </div>
+
+        <!-- 10. -->
+        <div class="gallery-item" data-category="urban" data-title="Gare de Brazzaville" data-desc="L'architecture coloniale">
+            <img src="images/gare de brazzaville.jpg" alt="Gare Brazzaville" loading="lazy">
+            <div class="overlay">
+                <h3>Gare de Brazzaville</h3>
+                <p>Vestige de l'époque coloniale.</p>
+                <span class="category-badge"> Urbain</span>
+            </div>
+        </div>
+
+        <!-- 11. -->
+        <div class="gallery-item" data-category="events" data-title="Carnaval de Poto-Poto" data-desc="Masques et paillettes">
+            <img src="images/carnaval de poto poto.jpg" alt="Carnaval Poto-Poto" loading="lazy">
+            <div class="overlay">
+                <h3>Carnaval de Poto-Poto</h3>
+                <p>Défilé haut en couleurs.</p>
+                <span class="category-badge"> Événements</span>
+            </div>
+        </div>
+
+        
+       
+
+    <!-- PAGINATION (bonus visuel) -->
+    <div class="pagination">
+        <button class="active-page">1</button>
+        <button>2</button>
+        <button>3</button>
+        <button>⋯</button>
+    </div>
+
+    <div class="footer">
+        Projet 4.2 — Grid 3 colonnes • Overlay au hover • Responsive • Lightbox & Filtres
+    </div>
+</div>
+
+<!-- ---------- LIGHTBOX (HTML) ---------- -->
+<div class="lightbox" id="lightbox">
+    <span class="close-btn" id="closeLightbox">✕</span>
+    <img id="lightboxImage" src="" alt="Aperçu agrandi">
+    <span class="caption-light" id="lightboxCaption">Légende</span>
+</div>
+
+
+</body>
+</html>
